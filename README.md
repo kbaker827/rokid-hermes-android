@@ -1,5 +1,7 @@
 # Rokid Hermes
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 An Android voice client for [Nous Research Hermes Agent](https://github.com/NousResearch/hermes-agent) on **Rokid Style** glasses — speak to the glasses mic, get Hermes responses spoken back through the glasses speakers via ElevenLabs TTS.
 
 ---
